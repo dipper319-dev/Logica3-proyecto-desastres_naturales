@@ -1,0 +1,6 @@
+faker
+mmh3
+bitarray
+matplotlib
+seaborn
+numpy
